@@ -9,10 +9,72 @@ export const site = {
   location: "Norway",
   email: "jan.egil.staff@qupda.com",
   intro:
-    "I build complete apps on my own: the iPhone and Android app, the web app and the server behind them. Two of them are live today, and a third is on its way.",
+    "I build complete apps on my own: the iPhone and Android app, the web app and the server behind them. Here are four of them, each one designed, built and shipped by me.",
 };
 
 export const projects = [
+  {
+    id: "space",
+    name: "Qup Space",
+    tagline: "Watch the work move.",
+    accent: "#6D5EFC",
+    accentSoft: "#1C1748",
+    dark: true, // the app and site use a dark "night" look
+    icon: "/screens/space-icon.png",
+    // Shown in the phones at the top of the page instead of the first screenshot
+    hero: { src: "/screens/space-login.webp", alt: "Qup Space sign-in screen" },
+    banner: { src: "/screens/space-cover.webp", alt: "Qup Space board on the web, with the Today and Inbox screens on two phones" },
+    description: [
+      "Qup Space is a shared board for small teams. Projects, tasks and the conversation about them live in one place, and every change shows up live: when someone drags a card to Done, everyone else sees it land, on the web and on their phone.",
+      "It is the largest of my apps: an iPhone and Android app, a web app with board, list and calendar views, and a Node.js API that pushes updates over WebSockets and sends push notifications and email. It is free, and anyone can try it without an account: the demo opens a sample workspace that resets every night.",
+    ],
+    features: [
+      {
+        title: "Live boards",
+        text: "Drag a card and everyone sees it move, and you can see who else is looking at the same board.",
+      },
+      {
+        title: "Board, list and calendar",
+        text: "Three views of the same tasks on the web. On the phone, one column per screen that you swipe between.",
+      },
+      {
+        title: "Today and inbox",
+        text: "What's due and overdue across every project, and one inbox for assignments, moves, comments and mentions.",
+      },
+      {
+        title: "Comments and @mentions",
+        text: "Talk about the work on the task itself, and mention a teammate to make sure they see it.",
+      },
+      {
+        title: "Search everything",
+        text: "⌘K on the web finds tasks, projects and people. Type a key like WEB-12 to jump straight to a task.",
+      },
+      {
+        title: "Made for real teams",
+        text: "Owners, admins, members and guests, email invites, push notifications you choose, and the history of every change.",
+      },
+    ],
+    screens: [
+      { src: "/screens/space-projects.webp", alt: "Qup Space projects with progress for each" },
+      { src: "/screens/space-today.webp", alt: "Qup Space Today screen with overdue and upcoming tasks" },
+      { src: "/screens/space-inbox.webp", alt: "Qup Space inbox with assignments, moves and comments" },
+    ],
+    web: {
+      url: "space.qupda.com",
+      // Several web screenshots are shown side by side
+      shots: [
+        { src: "/screens/space-web-home.webp", alt: "space.qupda.com home page: Watch the work move." },
+        { src: "/screens/space-web-board.webp", alt: "Qup Space on the web: a project board with five columns" },
+      ],
+    },
+    links: [
+      // No href = shown as a muted pill. Add the store URLs when the app is live.
+      { label: "App Store (soon)", href: null },
+      { label: "Google Play (soon)", href: null },
+      { label: "space.qupda.com", href: "https://space.qupda.com" },
+    ],
+    stack: ["Expo Router / React Native", "Next.js", "Node.js / Express", "Socket.IO", "MongoDB", "zod", "DigitalOcean", "Vercel"],
+  },
   {
     id: "recover",
     name: "Qup Recover",
@@ -201,6 +263,6 @@ export const skills = [
   },
   {
     title: "Servers and data",
-    text: "Node.js APIs with MongoDB, sign-in, admin tools and hosting on DigitalOcean.",
+    text: "Node.js APIs with MongoDB, real-time updates, sign-in, admin tools and hosting on DigitalOcean.",
   },
 ];

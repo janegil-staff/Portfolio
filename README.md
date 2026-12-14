@@ -10,6 +10,7 @@ with screenshots. Below are the apps and my open-source packages, with links.
 
 | App | What it is | Links |
 | --- | --- | --- |
+| <img src="public/screens/space-icon.png" width="20" alt="" /> **Qup Space** | A shared board for small teams: live boards where everyone sees each change land, board, list and calendar views, Today and an inbox, comments with @mentions, and search. Free, with a demo that needs no account. | App Store (soon) · Google Play (soon) · [space.qupda.com](https://space.qupda.com) |
 | <img src="public/screens/recover-icon.png" width="20" alt="" /> **Qup Recover** | A daily companion for recovery from substance use: check-ins, a calendar of cravings and mood, validated questionnaires, and sharing with a clinician through a one-time code. | [App Store](https://apps.apple.com/app/id6762452909) · [Google Play](https://play.google.com/store/apps/details?id=com.qupda.recover) · [recover-online.com](https://recover-online.com) |
 | <img src="public/screens/pulse-icon.png" width="20" alt="" /> **Qup Pulse** | What's happening right around you: a feed ranked by distance, people nearby, chat, and voice and video calls. | [App Store](https://apps.apple.com/us/app/qup-pulse/id6790453535) · [Google Play](https://play.google.com/store/apps/details?id=com.qup.pulse) · [quppulse.com](https://quppulse.com) |
 | <img src="public/screens/asi-icon.png" width="20" alt="" /> **Qup ASI** | A guide to artificial superintelligence: key ideas in plain language, expert forecasts on one chart, a timeline and who is working on it, in 35 languages. | [App Store](https://apps.apple.com/app/id6829129341) · Google Play (soon) · [qupasi.com](https://qupasi.com) |
@@ -18,6 +19,7 @@ Each app is one Expo / React Native codebase for iPhone and Android, a Next.js
 website on the same account and data, and a Node.js API with MongoDB.
 
 <p>
+  <img src="public/screens/space-today.webp" width="190" alt="Qup Space Today screen" />
   <img src="public/screens/recover-home.webp" width="190" alt="Qup Recover home screen" />
   <img src="public/screens/pulse-feed.webp" width="190" alt="Qup Pulse local feed" />
   <img src="public/screens/asi-forecasts.webp" width="190" alt="Qup ASI forecast chart" />

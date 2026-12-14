@@ -211,7 +211,7 @@ a {
   margin-top: 2.25rem;
 }
 
-/* Two phones leaning on each other: the page's one memorable moment */
+/* The apps' phones leaning on each other: the page's one memorable moment */
 .hero__stage {
   position: relative;
   height: clamp(420px, 48vw, 600px);
@@ -226,30 +226,42 @@ a {
   animation: settle 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
-/* Back left */
+/* Four phones fanned out left to right; the first app is in front */
+.hero__card {
+  --shift: -50%;
+  width: clamp(150px, 15vw, 205px);
+}
+
 .hero__card--1 {
-  --rot: -9deg;
-  left: 4%;
-  top: 6%;
+  --rot: -10deg;
+  left: 13%;
+  top: 16%;
+  z-index: 1;
   animation-delay: 0.1s;
 }
 
-/* Back right */
-.hero__card--2 {
-  --rot: 9deg;
-  right: 0;
-  top: 8%;
-  animation-delay: 0.2s;
+.hero__card--0 {
+  --rot: -3deg;
+  left: 39%;
+  top: 6%;
+  z-index: 4;
+  width: clamp(175px, 17vw, 230px);
 }
 
-/* Front centre */
-.hero__card--0 {
-  --rot: -1deg;
-  --shift: -50%;
-  left: 62%;
-  top: 14%;
+.hero__card--3 {
+  --rot: 5deg;
+  left: 64%;
+  top: 18%;
+  z-index: 3;
+  animation-delay: 0.15s;
+}
+
+.hero__card--2 {
+  --rot: 11deg;
+  left: 88%;
+  top: 4%;
   z-index: 2;
-  width: clamp(190px, 20vw, 250px);
+  animation-delay: 0.2s;
 }
 
 .hero__card::before {
@@ -726,11 +738,11 @@ a {
   }
 
   .hero__card {
-    width: 170px;
+    width: 150px;
   }
 
   .hero__card--0 {
-    width: 190px;
+    width: 175px;
   }
 
   .project__phones {
@@ -768,11 +780,19 @@ a {
   }
 
   .hero__card {
-    width: 132px;
+    width: 118px;
   }
 
   .hero__card--0 {
-    width: 160px;
+    width: 142px;
+  }
+
+  .hero__card--1 {
+    left: 22%;
+  }
+
+  .hero__card--2 {
+    left: 78%;
   }
 
   .hero__stage {
