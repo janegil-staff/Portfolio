@@ -22,7 +22,7 @@ export const projects = [
     dark: true, // the app and site use a dark "night" look
     icon: "/screens/space-icon.png",
     // Shown in the phones at the top of the page instead of the first screenshot
-    hero: { src: "/screens/space-login.webp", alt: "Qup Space sign-in screen" },
+    hero: { src: "/screens/space-hero.webp", alt: "Qup Space projects screen with progress for each project" },
     banner: { src: "/screens/space-cover.webp", alt: "Qup Space board on the web, with the Today and Inbox screens on two phones" },
     description: [
       "Qup Space is a shared board for small teams. Projects, tasks and the conversation about them live in one place, and every change shows up live: when someone drags a card to Done, everyone else sees it land, on the web and on their phone.",
