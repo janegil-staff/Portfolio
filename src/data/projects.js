@@ -70,7 +70,7 @@ export const projects = [
     links: [
       // No href = shown as a muted pill. Add the store URLs when the app is live.
       { label: "App Store (soon)", href: null },
-      { label: "Google Play (soon)", href: null },
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.qup.space" },
       { label: "space.qupda.com", href: "https://space.qupda.com" },
     ],
     stack: ["Expo Router / React Native", "Next.js", "Node.js / Express", "Socket.IO", "MongoDB", "zod", "DigitalOcean", "Vercel"],
