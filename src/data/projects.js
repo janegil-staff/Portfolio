@@ -118,7 +118,7 @@ export const projects = [
       { src: "/screens/recover-login.webp", alt: "Qup Recover sign-in screen" },
     ],
     web: {
-      url: "recover-online.com",
+      url: "recover.qupda.com",
       // Several web screenshots are shown side by side
       shots: [
         { src: "/screens/recover-web-calendar.webp", alt: "Qup Recover doctor view: wellness index and calendar" },
@@ -128,7 +128,7 @@ export const projects = [
     links: [
       { label: "App Store", href: "https://apps.apple.com/app/id6762452909" },
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.qupda.recover" },
-      { label: "recover-online.com", href: "https://recover-online.com" },
+      { label: "recover.qupda.com", href: "https://recover.qupda.com" },
     ],
     stack: ["Expo / React Native", "Next.js", "Node.js API", "MongoDB", "Recharts"],
   },
@@ -143,7 +143,7 @@ export const projects = [
     banner: { src: "/screens/pulse-hero.webp", alt: "Two people watching the sunset over a city" },
     description: [
       "Qup Pulse is the pulse of whatever neighbourhood you're in. Post to the people who are actually near you, and see what's happening right now, whether you're in Bergen, Berlin or Bangkok.",
-      "The feed ranks posts by how close to you they were made, and you decide the range: just the blocks around you or the whole world. When you meet someone interesting, you can follow them, chat, or start a voice or video call, on your phone or at quppulse.com.",
+      "The feed ranks posts by how close to you they were made, and you decide the range: just the blocks around you or the whole world. When you meet someone interesting, you can follow them, chat, or start a voice or video call, on your phone or at pulse.qupda.com.",
     ],
     features: [
       {
@@ -168,7 +168,7 @@ export const projects = [
       },
       {
         title: "Phone and web",
-        text: "The same account on iPhone, Android and quppulse.com, in 12 languages.",
+        text: "The same account on iPhone, Android and pulse.qupda.com, in 12 languages.",
       },
     ],
     screens: [
@@ -177,7 +177,7 @@ export const projects = [
       { src: "/screens/pulse-profile.webp", alt: "Qup Pulse profile page" },
     ],
     web: {
-      url: "quppulse.com",
+      url: "pulse.qupda.com",
       // Several web screenshots are shown side by side
       shots: [
         { src: "/screens/pulse-web-discover.webp", alt: "Qup Pulse on the web: people nearby in Bergen" },
@@ -187,7 +187,7 @@ export const projects = [
     links: [
       { label: "App Store", href: "https://apps.apple.com/us/app/qup-pulse/id6790453535" },
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.qup.pulse" },
-      { label: "quppulse.com", href: "https://quppulse.com" },
+      { label: "pulse.qupda.com", href: "https://pulse.qupda.com" },
     ],
     stack: ["Expo / React Native", "WebRTC", "Next.js", "Node.js API", "MongoDB", "DigitalOcean"],
   },
@@ -201,7 +201,7 @@ export const projects = [
     icon: "/screens/asi-icon.png",
     description: [
       "Qup ASI is a guide to artificial superintelligence: AI that could one day far exceed human ability. It explains the ideas behind the debate in plain language and gathers what the experts actually predict, so anyone can follow one of the big questions of our time.",
-      "Forecasts from surveys, professional forecasters and AI lab leaders sit side by side on one chart, each showing the year it gives roughly even odds, with a link to the source. A timeline runs from Turing to today, and a directory covers the labs, researchers and government institutes working on it. The app and qupasi.com read from the same API.",
+      "Forecasts from surveys, professional forecasters and AI lab leaders sit side by side on one chart, each showing the year it gives roughly even odds, with a link to the source. A timeline runs from Turing to today, and a directory covers the labs, researchers and government institutes working on it. The app and asi.qupda.com read from the same API.",
     ],
     features: [
       {
@@ -235,18 +235,18 @@ export const projects = [
       { src: "/screens/asi-orgs.webp", alt: "Qup ASI organizations working on superintelligence" },
     ],
     web: {
-      url: "qupasi.com",
+      url: "asi.qupda.com",
       // Several web screenshots are shown side by side
       shots: [
-        { src: "/screens/asi-web-home.webp", alt: "qupasi.com home page: When could AI surpass us?" },
-        { src: "/screens/asi-web-forecasts.webp", alt: "qupasi.com forecasts: expert predictions on one chart" },
+        { src: "/screens/asi-web-home.webp", alt: "asi.qupda.com home page: When could AI surpass us?" },
+        { src: "/screens/asi-web-forecasts.webp", alt: "asi.qupda.com forecasts: expert predictions on one chart" },
       ],
     },
     links: [
       // No href = shown as a muted pill. Add the store URLs when the app is live.
       { label: "App Store", href: "https://apps.apple.com/app/id6829129341" },
       { label: "Google Play (soon)", href: null },
-      { label: "qupasi.com", href: "https://qupasi.com" },
+      { label: "asi.qupda.com", href: "https://asi.qupda.com" },
     ],
     stack: ["Expo Router / React Native", "Next.js", "Node.js API", "i18next", "DigitalOcean", "Vercel"],
   },
