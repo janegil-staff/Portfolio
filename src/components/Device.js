@@ -1,6 +1,7 @@
 // src/components/Device.js
 // Phone and browser frames. When an image src is missing, a placeholder screen is shown
 // with the file path to add, so the layout looks finished before screenshots exist.
+// Browser can also show a live component (children) instead of a screenshot.
 
 /* eslint-disable @next/next/no-img-element */
 
@@ -33,7 +34,7 @@ export function Phone({ src, alt, accent, className = "", priority = false }) {
   );
 }
 
-export function Browser({ url, src, alt, accent }) {
+export function Browser({ url, src, alt, accent, children }) {
   return (
     <figure className="browser">
       <div className="browser__bar" aria-hidden="true">
@@ -44,8 +45,8 @@ export function Browser({ url, src, alt, accent }) {
         </span>
         <span className="browser__url">{url}</span>
       </div>
-      <div className={src ? "browser__screen" : "browser__screen browser__screen--empty"}>
-        {src ? <img src={src} alt={alt} loading="lazy" /> : <Placeholder alt={alt} accent={accent} wide />}
+      <div className={src || children ? "browser__screen" : "browser__screen browser__screen--empty"}>
+        {children ?? (src ? <img src={src} alt={alt} loading="lazy" /> : <Placeholder alt={alt} accent={accent} wide />)}
       </div>
     </figure>
   );

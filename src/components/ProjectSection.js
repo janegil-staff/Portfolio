@@ -3,6 +3,10 @@
 
 /* eslint-disable @next/next/no-img-element */
 import { Phone, Browser } from "./Device";
+import SpaceLiveBoard from "./SpaceLiveBoard";
+
+// Live (animated) web shots, picked by `live` in a project's web.shots
+const LIVE = { "space-board": SpaceLiveBoard };
 
 export default function ProjectSection({ project }) {
   const { id, name, tagline, accent, accentSoft, dark, icon, banner, description, features, screens, web, links, stack } = project;
@@ -74,9 +78,14 @@ export default function ProjectSection({ project }) {
         <div className="project__web">
           {web.shots ? (
             <div className="web-shots">
-              {web.shots.map((shot) => (
-                <Browser key={shot.src} url={web.url} src={shot.src} alt={shot.alt} accent={accent} />
-              ))}
+              {web.shots.map((shot) => {
+                const Live = shot.live && LIVE[shot.live];
+                return (
+                  <Browser key={shot.src || shot.live} url={web.url} src={shot.src} alt={shot.alt} accent={accent}>
+                    {Live ? <Live label={shot.alt} /> : null}
+                  </Browser>
+                );
+              })}
             </div>
           ) : (
             <Browser url={web.url} src={web.src} alt={web.alt} accent={accent} />

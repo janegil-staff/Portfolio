@@ -61,9 +61,10 @@ export const projects = [
     ],
     web: {
       url: "space.qupda.com",
-      // Several web screenshots are shown side by side
+      // Several web screenshots are shown side by side. `live` shows an animated component instead of an image.
       shots: [
-        { src: "/screens/space-web-home.webp", alt: "space.qupda.com home page: Watch the work move." },
+        // Live copy of the animated board on the space.qupda.com front page
+        { live: "space-board", alt: "Qup Space board where three people move tasks between To do, In progress and Done" },
         { src: "/screens/space-web-board.webp", alt: "Qup Space on the web: a project board with five columns" },
       ],
     },
