@@ -65,7 +65,7 @@ export const projects = [
       shots: [
         // Live copy of the animated board on the space.qupda.com front page
         { live: "space-board", alt: "Qup Space board where three people move tasks between To do, In progress and Done" },
-        { src: "/screens/space-web-board.webp", alt: "Qup Space on the web: a project board with five columns" },
+        { src: "/screens/space-web-dashboard.webp", alt: "Qup Space home on the web: tasks assigned to me, due dates and progress for each project" },
       ],
     },
     links: [
