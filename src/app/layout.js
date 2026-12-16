@@ -1,4 +1,5 @@
 // src/app/layout.js
+import Script from "next/script";
 import "./globals.css";
 import { site } from "@/data/projects";
 
@@ -18,7 +19,11 @@ export default function RootLayout({ children }) {
           href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        {/* Visit counts for admin.qupda.com (no cookies) */}
+        <Script src="https://admin.qupda.com/t.js" strategy="afterInteractive" />
+      </body>
     </html>
   );
 }
