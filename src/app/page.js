@@ -57,7 +57,7 @@ export default function Home() {
               {projects
                 .map((p) => ({ ...p, shot: p.hero ?? p.screens[0] }))
                 .filter((p) => p.shot?.src)
-                .slice(0, 4)
+                .slice(0, 5)
                 .map((p, i) => (
                   <div key={p.id} className={`hero__card hero__card--${i}`} style={{ "--accent": p.accent }}>
                     <Phone src={p.shot.src} alt={p.name} accent={p.accent} priority={i === 0} />

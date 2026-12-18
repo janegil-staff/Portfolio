@@ -9,7 +9,7 @@ export const site = {
   location: "Norway",
   email: "jan.egil.staff@qupda.com",
   intro:
-    "I build complete apps on my own: the iPhone and Android app, the web app and the server behind them. Here are four of them, each one designed, built and shipped by me.",
+    "I build complete apps on my own: the iPhone and Android app, the web app and the server behind them. Here are five of them, each one designed, built and shipped by me.",
 };
 
 export const projects = [
@@ -250,6 +250,67 @@ export const projects = [
       { label: "asi.qupda.com", href: "https://asi.qupda.com" },
     ],
     stack: ["Expo Router / React Native", "Next.js", "Node.js API", "i18next", "DigitalOcean", "Vercel"],
+  },
+  {
+    id: "dating",
+    name: "Qup Dating",
+    tagline: "Match. Connect. Love.",
+    accent: "#EC1C5C",
+    accentSoft: "#3A0C24",
+    dark: true, // the app and site use a dark rose look
+    icon: "/screens/dating-icon.png",
+    // Shown in the phones at the top of the page instead of the first screenshot
+    hero: { src: "/screens/dating-hero.webp", alt: "Qup Dating Discover screen with a profile card to swipe" },
+    description: [
+      "Qup Dating is a dating app for meeting people near you, in your own language. Swipe through profiles with photos, prompts and interests, see who already likes you, and when it's a match, chat and video call in the app or at dating.qupda.com.",
+      "Behind it is an iPhone and Android app and a website on the same account, and a Node.js API with live chat over WebSockets and video calls that work between phone and browser. New photos are checked automatically before others see them, and reports land in an admin tool. It speaks 35 languages, including right-to-left Arabic and Hebrew.",
+    ],
+    features: [
+      {
+        title: "Swipe and Likes You",
+        text: "Swipe through people or open the whole profile. Likes You shows who already liked you, so one tap makes a match.",
+      },
+      {
+        title: "Profiles with personality",
+        text: "Photos, prompts, interests and what you're looking for, and a verified badge for people who show it's really them.",
+      },
+      {
+        title: "Live chat",
+        text: "Typing and read receipts, reactions, photos and GIFs, and you can delete a message for both of you.",
+      },
+      {
+        title: "Video calls",
+        text: "Call a match from the app or the website, iPhone to Android to browser, once you've both written.",
+      },
+      {
+        title: "Built for safety",
+        text: "Report and block in one tap, gentle warnings about common scams, and photos checked for nudity.",
+      },
+      {
+        title: "35 languages",
+        text: "The whole app and site, from Norwegian to Japanese, with sign-in by email, Google or Apple.",
+      },
+    ],
+    screens: [
+      { src: "/screens/dating-likes.webp", alt: "Qup Dating Likes You: people who already liked you" },
+      { src: "/screens/dating-matches.webp", alt: "Qup Dating new matches" },
+      { src: "/screens/dating-chat.webp", alt: "Qup Dating chat with a reaction and a deleted message" },
+    ],
+    web: {
+      url: "dating.qupda.com",
+      // Several web screenshots are shown side by side
+      shots: [
+        { src: "/screens/dating-web-home.webp", alt: "dating.qupda.com front page: Match. Connect. Love." },
+        { src: "/screens/dating-web-discover.webp", alt: "Qup Dating on the web: Discover with a profile card" },
+      ],
+    },
+    links: [
+      // No href = shown as a muted pill. Add the store URLs when the app is live.
+      { label: "App Store (coming soon)", href: null },
+      { label: "Google Play (coming soon)", href: null },
+      { label: "dating.qupda.com", href: "https://dating.qupda.com" },
+    ],
+    stack: ["Expo Router / React Native", "Next.js", "Node.js / Express", "Socket.IO", "LiveKit", "MongoDB", "Cloudinary", "DigitalOcean", "Vercel"],
   },
 ];
 
